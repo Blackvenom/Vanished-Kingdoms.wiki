@@ -17,7 +17,9 @@
 <img src="https://github.com/user-attachments/assets/2cedd18c-0706-4d9d-800b-3dd8a2b03907" width="200">
 <img src="https://github.com/user-attachments/assets/13e9e603-b3ba-4b89-ba61-57cf0b4a4ac7" width="200">
 <img src="https://github.com/user-attachments/assets/9f0d727a-3269-46a9-83ff-ec1d86b787be" width="200">
+
 Höhe×Breite 121×54 cm
+
 ## Schilde
 ## Waffen
 
