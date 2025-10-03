@@ -36,3 +36,7 @@
 # Wirtschaftsgebäude
 
 # Nordmauer
+
+# Brunnen (obere Burg) -> TBD
+# Schmied -> TBD
+# Stallungen im Zwinger inkl. Heustapel -> TBD
