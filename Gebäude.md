@@ -1,10 +1,23 @@
 # Bergfried
-Eingang Westseite
-Vorbau an Nordseite
+* Eingang Westseite
+* Vorbau an Nordseite
 
 # Bergfried Anbau
+* zweistöckig
+* Satteldach
 
 # Palas (Wohnhaus)
+* Dreistöckig
+* 20m hoch
+* kamin in Südwand
+* rundbogenfenster in Westwand
+* Untergeschoss Küche und Vorratsraum, Öffnung für Küchenabfälle
+> * 1. Stock: Schlaf- und Arbeitsräume Personal, zugemauerter Abtritt (Aborterker?)
+> * 2. Stock: Schlaf-, Wohn- und Wirtschaftsräume für Burgherrschaft
+* 3. Stock: Großer Saal, Südwand Aborterker
+* 4. Stock: Wehrgang mit Schießscharten
+* Kapelle zwischen Palas und Bergfried
+* Eine vermauerte Öffnung im Untergeschoss und eine schräg darüberliegende im dritten Geschoss führte jeweils zu einem Abtritt
 
 # Lagerhaus
 
