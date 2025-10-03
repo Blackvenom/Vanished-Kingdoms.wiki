@@ -5,6 +5,12 @@
 ## Seile
 ## Wassertröge
 ## Säcke
+### Sack klein
+<img src="https://github.com/user-attachments/assets/a040ed8a-e878-4222-a0f9-8039e90857c4" height="400">
+
+### Sack groß
+<img src="https://github.com/user-attachments/assets/ee34998d-1ca2-4aa8-a39e-274a039eb304" height="400">
+
 ## Wappen/Inschriften an Fasssage/Mauern
 ## Flaggen/Stoffbehänge
 ## Kräuterbeet, gepflanzter Baum
