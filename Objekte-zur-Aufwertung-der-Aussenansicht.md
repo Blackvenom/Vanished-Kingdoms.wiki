@@ -23,9 +23,9 @@ https://sammlung.wienmuseum.at/alben/psqgtjq3ykmg5yppx-schilde-aus-dem-spaeten-m
 Höhe×Breite 116,5×54,5 cm
 
 ### Referenz 3
-<img src="https://github.com/user-attachments/assets/2cedd18c-0706-4d9d-800b-3dd8a2b03907" width="200">
-<img src="https://github.com/user-attachments/assets/13e9e603-b3ba-4b89-ba61-57cf0b4a4ac7" width="200">
-<img src="https://github.com/user-attachments/assets/9f0d727a-3269-46a9-83ff-ec1d86b787be" width="200">
+<img src="https://github.com/user-attachments/assets/2cedd18c-0706-4d9d-800b-3dd8a2b03907" height="400">
+<img src="https://github.com/user-attachments/assets/13e9e603-b3ba-4b89-ba61-57cf0b4a4ac7" height="400">
+<img src="https://github.com/user-attachments/assets/9f0d727a-3269-46a9-83ff-ec1d86b787be" height="400">
 
 https://sammlung.wienmuseum.at/alben/psqgtjq3ykmg5yppx-schilde-aus-dem-spaeten-mittelalter/#575076-setztartsche-pavese-schildmotiv-arma-christi-darueber-ihs-monogramm-darunter-schriftzug-maria
 
