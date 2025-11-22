@@ -2,7 +2,7 @@
 ## Fässer
 ## Laternen
 ## Fackeln
-<img alt="image" src="https://github.com/user-attachments/assets/f88bd5af-ae0b-4d75-8566-a173c24d4a0e" />
+<img src="https://github.com/user-attachments/assets/f88bd5af-ae0b-4d75-8566-a173c24d4a0e" height="400">
 
 ## Seile
 ## Wassertröge
