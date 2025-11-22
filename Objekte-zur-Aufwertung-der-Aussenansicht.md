@@ -2,6 +2,8 @@
 ## Fässer
 ## Laternen
 ## Fackeln
+<img width="1500" height="1120" alt="image" src="https://github.com/user-attachments/assets/f88bd5af-ae0b-4d75-8566-a173c24d4a0e" />
+
 ## Seile
 ## Wassertröge
 ## Säcke
