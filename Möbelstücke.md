@@ -1,5 +1,5 @@
 # Allgemein
-## ## Flaggen an den Wänden
+## Flaggen an den Wänden
 ## Hocker
 ## Bänke mit Kissen und Leder
 ## Holzschaite
