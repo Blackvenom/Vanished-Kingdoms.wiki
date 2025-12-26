@@ -1,6 +1,6 @@
 # Allgemein
 ## Fässer
-<img width="721" height="657" alt="image" src="https://github.com/user-attachments/assets/2a6fbe58-227e-4129-9904-42c177bbb3c9" />
+<img src="https://github.com/user-attachments/assets/2a6fbe58-227e-4129-9904-42c177bbb3c9" height="200"/>
 
 ## Fackeln
 <img src="https://github.com/user-attachments/assets/f88bd5af-ae0b-4d75-8566-a173c24d4a0e" height="200">
