@@ -6,10 +6,10 @@
 <img src="https://github.com/user-attachments/assets/f88bd5af-ae0b-4d75-8566-a173c24d4a0e" height="200">
 
 ## Seile
-<img width="681" height="671" alt="image" src="https://github.com/user-attachments/assets/0b89017e-c312-4c2e-8660-b58264a1c5cc" />
+<img src="https://github.com/user-attachments/assets/0b89017e-c312-4c2e-8660-b58264a1c5cc" height="200"/>
 
 ## Wassertröge
-<img width="1154" height="846" alt="image" src="https://github.com/user-attachments/assets/79896c22-1506-4517-b8d4-c39bf4f89fdb" />
+<img src="https://github.com/user-attachments/assets/79896c22-1506-4517-b8d4-c39bf4f89fdb" height="200"/>
 
 ## Säcke
 <img src="https://github.com/user-attachments/assets/a040ed8a-e878-4222-a0f9-8039e90857c4" height="200">
@@ -49,16 +49,16 @@ https://sammlung.wienmuseum.at/alben/psqgtjq3ykmg5yppx-schilde-aus-dem-spaeten-m
 Höhe×Breite 121×54 cm
 
 ## Waffen
-<img width="449" height="588" alt="image" src="https://github.com/user-attachments/assets/e2d70183-942b-4e98-b7d3-e7294bd371ea" />
-<img width="298" height="721" alt="image" src="https://github.com/user-attachments/assets/e1a766ba-90a4-470d-adf8-3f6ca7dd46d0" />
+<img src="https://github.com/user-attachments/assets/e2d70183-942b-4e98-b7d3-e7294bd371ea" height="200"/>
+<img src="https://github.com/user-attachments/assets/e1a766ba-90a4-470d-adf8-3f6ca7dd46d0" height="200"/>
 
 
 # Untere Burg
 ## Feuerstelle mit Kochtopf+Bänke
 ## Holzstapel
-<img width="768" height="547" alt="image" src="https://github.com/user-attachments/assets/e44fc76c-f3ef-4f9e-8880-93eb96d88181" />
+<img src="https://github.com/user-attachments/assets/e44fc76c-f3ef-4f9e-8880-93eb96d88181" height="200"/>
 
 ## Stamm plus Holzbeil
 
 ## Wassereimer am Brunnen
-<img width="531" height="513" alt="image" src="https://github.com/user-attachments/assets/b89ca945-3b70-4c9a-9dca-53b682e64b39" />
+<img src="https://github.com/user-attachments/assets/b89ca945-3b70-4c9a-9dca-53b682e64b39" height="200"/>
