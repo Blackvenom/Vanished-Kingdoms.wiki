@@ -16,6 +16,10 @@
 <img src="https://github.com/user-attachments/assets/ee34998d-1ca2-4aa8-a39e-274a039eb304" height="200">
 
 ## Wappen/Inschriften an Fasssage/Mauern
+<img src="https://github.com/user-attachments/assets/0de28b8c-f234-4297-8ef9-752829d865d3" height="200">
+<img src="https://github.com/user-attachments/assets/b9a4a5ca-5473-4469-95b8-58931400d08c" height="200">
+
+
 ## Flaggen/Stoffbehänge
 ## Kräuterbeet, gepflanzter Baum
 ## Pflanzen an Mauern
