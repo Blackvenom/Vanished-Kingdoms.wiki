@@ -6,7 +6,11 @@
 <img src="https://github.com/user-attachments/assets/f88bd5af-ae0b-4d75-8566-a173c24d4a0e" height="400">
 
 ## Seile
+<img width="681" height="671" alt="image" src="https://github.com/user-attachments/assets/0b89017e-c312-4c2e-8660-b58264a1c5cc" />
+
 ## Wassertröge
+<img width="1154" height="846" alt="image" src="https://github.com/user-attachments/assets/79896c22-1506-4517-b8d4-c39bf4f89fdb" />
+
 ## Säcke
 <img src="https://github.com/user-attachments/assets/a040ed8a-e878-4222-a0f9-8039e90857c4" height="400">
 <img src="https://github.com/user-attachments/assets/ee34998d-1ca2-4aa8-a39e-274a039eb304" height="400">
