@@ -1,6 +1,6 @@
 # Allgemein
 ## Fässer
-## Laternen
+
 ## Fackeln
 <img src="https://github.com/user-attachments/assets/f88bd5af-ae0b-4d75-8566-a173c24d4a0e" height="400">
 
@@ -46,11 +46,17 @@ https://sammlung.wienmuseum.at/alben/psqgtjq3ykmg5yppx-schilde-aus-dem-spaeten-m
 
 Höhe×Breite 121×54 cm
 
-## Schilde
 ## Waffen
+<img width="449" height="588" alt="image" src="https://github.com/user-attachments/assets/e2d70183-942b-4e98-b7d3-e7294bd371ea" />
+<img width="298" height="721" alt="image" src="https://github.com/user-attachments/assets/e1a766ba-90a4-470d-adf8-3f6ca7dd46d0" />
+
 
 # Untere Burg
 ## Feuerstelle mit Kochtopf+Bänke
-## Holzager inkl. Holzstapel
+## Holzstapel
+<img width="768" height="547" alt="image" src="https://github.com/user-attachments/assets/e44fc76c-f3ef-4f9e-8880-93eb96d88181" />
+
 ## Stamm plus Holzbeil
+
 ## Wassereimer am Brunnen
+<img width="531" height="513" alt="image" src="https://github.com/user-attachments/assets/b89ca945-3b70-4c9a-9dca-53b682e64b39" />
