@@ -46,6 +46,9 @@
 * Waffen
 
 # Wirtschaftsgebäude
+* Steinboden
+* Massive Eichensäule(n) mitten im Raum
+* Nischen in der Wand als Ablage für Talglichter
 * Fässer an den Wänden (liegend, in Regalen)
 * Regale mit Vasen, Kisten und Körben
 
