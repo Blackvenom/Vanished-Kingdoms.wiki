@@ -14,9 +14,3 @@
 # Wirtschaftsgebäude/Lager
 ## Fässer an den Wänden (liegend, in Regalen)
 ## Regale mit Vasen, Kisten und Körben
-
-# Militärische Gebäude
-## Rüstungsständer
-## Waffenständer
-## Rüstungen
-## Waffen
