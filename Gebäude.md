@@ -32,20 +32,22 @@
 # Runder Turm
 
 # Eckiger Turm
-## Beleuchtung: Schwingende Talglichter
-## Beheizung: Kohlebecken
-## Dielenboden
-## Verzierte Truhe
-## Einfache, solide Treppe
-## Regal mit Geschirr, Krügen, Seilen, Waffen, Talglichtern, ...
-## Hocker mit Stühlen
-## Tierpelze auf Boden und Hocker
-## Rüstungsständer
-## Waffenständer
-## Rüstungen
-## Waffen
+* Beleuchtung: Schwingende Talglichter
+* Beheizung: Kohlebecken
+* Dielenboden
+* Verzierte Truhe
+* Einfache, solide Treppe
+* Regal mit Geschirr, Krügen, Seilen, Waffen, Talglichtern, ...
+* Hocker mit Stühlen
+* Tierpelze auf Boden und Hocker
+* Rüstungsständer
+* Waffenständer
+* Rüstungen
+* Waffen
 
 # Wirtschaftsgebäude
+* Fässer an den Wänden (liegend, in Regalen)
+* Regale mit Vasen, Kisten und Körben
 
 # Nordmauer
 
