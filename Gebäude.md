@@ -60,6 +60,7 @@
 * Richtscheit
 * Bolzenlehre
 * Waage
+* Eisentopf mit drei Beinen für Schmelztiegel
 
 
 # Nordmauer
