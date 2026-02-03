@@ -49,14 +49,14 @@
 * Steinboden
 * Massive Eichensäule(n) mitten im Raum
 * Nischen in der Wand als Ablage für Talglichter
-## Maschinen
+
 * Schneidesel
 * Regal mit Hölzern
 * Ofen
 * Wippendrehbank für die Nussfertigung
 * Wickelvorrichtung für Garn und Federn
 * Bolzen-Schafthobel
-## Werkzeuge
+
 * Richtscheit
 * Bolzenlehre
 * Waage
