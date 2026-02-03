@@ -49,8 +49,19 @@
 * Steinboden
 * Massive Eichensäule(n) mitten im Raum
 * Nischen in der Wand als Ablage für Talglichter
-* Fässer an den Wänden (liegend, in Regalen)
-* Regale mit Vasen, Kisten und Körben
+* Maschinen
+* Schneidesel
+* Regal mit Hölzern
+* Ofen
+* Wippendrehbank für die Nussfertigung
+* Wickelvorrichtung für Garn und Federn
+* Bolzen-Schafthobel
+
+* Werkzeuge
+* Richtscheit
+* Bolzenlehre
+* Waage
+
 
 # Nordmauer
 
