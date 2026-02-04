@@ -51,9 +51,12 @@
 * Nischen in der Wand als Ablage für Talglichter
 
 * Schneidesel
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/5dcf78fe-f53b-42d5-99ed-783d56d6e86a" />
 * Regal mit Hölzern
 * Ofen
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/3b2f5175-20bb-416e-a4e1-2ac46816f4a7" />
 * Wippendrehbank für die Nussfertigung
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/1adbb8c4-917d-43f4-b5a6-00972ccf1da6" />
 * Wickelvorrichtung für Garn und Federn
 * Bolzen-Schafthobel
 
