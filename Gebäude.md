@@ -61,13 +61,20 @@
 * Wippendrehbank für die Nussfertigung
 <img width="400" alt="image" src="https://github.com/user-attachments/assets/1adbb8c4-917d-43f4-b5a6-00972ccf1da6" />
 
+* Spann/Ziehbank
+<img width="681" height="609" alt="image" src="https://github.com/user-attachments/assets/9f91bb2a-16d7-408c-93b7-65c93112d111" />
+
+* Amboss (um Sehnen zu klopfen)
+<img width="204" height="258" alt="image" src="https://github.com/user-attachments/assets/ac72b6ee-309f-4329-b35d-3642754f8c86" />
+
+
 * Wickelvorrichtung für Garn und Federn (auf Tisch)
 * Bolzen-Schafthobel (auf Tisch)
 * Richtscheit
 * Bolzenlehre
 * Waage
 * Eisentopf mit drei Beinen für Schmelztiegel
-* Amboss (um Sehnen zu klopfen)
+
 
 # Nordmauer
 
