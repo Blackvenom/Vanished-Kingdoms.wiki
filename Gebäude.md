@@ -47,7 +47,6 @@
 
 # Wirtschaftsgebäude
 * Steinboden
-* Massive Eichensäule(n) mitten im Raum
 * Nischen in der Wand als Ablage für Talglichter
 
 * Schneidesel
