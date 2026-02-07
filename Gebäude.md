@@ -61,9 +61,8 @@
 * Wippendrehbank für die Nussfertigung
 <img width="400" alt="image" src="https://github.com/user-attachments/assets/1adbb8c4-917d-43f4-b5a6-00972ccf1da6" />
 
-* Wickelvorrichtung für Garn und Federn
-* Bolzen-Schafthobel
-
+* Wickelvorrichtung für Garn und Federn (auf Tisch)
+* Bolzen-Schafthobel (auf Tisch)
 * Richtscheit
 * Bolzenlehre
 * Waage
