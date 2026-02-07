@@ -55,6 +55,7 @@
 
 * Regal mit Hölzern
 * Ofen
+<img width="293" height="636" alt="image" src="https://github.com/user-attachments/assets/64a8f0e6-4b9b-42ac-a4ce-bcb28cda8463" />
 <img width="400" alt="image" src="https://github.com/user-attachments/assets/3b2f5175-20bb-416e-a4e1-2ac46816f4a7" />
 
 * Wippendrehbank für die Nussfertigung
