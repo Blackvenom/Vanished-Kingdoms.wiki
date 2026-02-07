@@ -68,7 +68,7 @@
 * Bolzenlehre
 * Waage
 * Eisentopf mit drei Beinen für Schmelztiegel
-
+* Amboss (um Sehnen zu klopfen)
 
 # Nordmauer
 
