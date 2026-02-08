@@ -74,7 +74,7 @@
 * Waage
 * Eisentopf mit drei Beinen für Schmelztiegel
 
-*Armbrust Bestandteile:
+Armbrust Bestandteile:
 Bogen (Holzkern, Horn und Sehnen)
 Schaft (Nut für Bolzen)
 Nuss (Metall)
@@ -84,7 +84,7 @@ Bindung Bogen an Schaftkopf (Hanfschnüre)
 Steigbügel an Vorderseite
 Sehne (Hanf oder Leinengarn)
 
-*Bolzen Bestandteile:
+Bolzen Bestandteile:
 Bolzen (Holz, 30-40cm Länge, hinten leicht eingehöhlt, damit Sehne hier drinliegen kann)
 Spitze ("Viereisen", viereckig)
 Befiederung (2x aus Leder, damit sauber in Rinne liegt)
