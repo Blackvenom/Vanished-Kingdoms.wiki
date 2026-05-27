@@ -29,9 +29,9 @@
 
 # Eingangstor
 
-# Runder Turm (fertig)
+# Runder Turm
 
-# Eckiger Turm
+# Eckiger Turm --fertig--
 * Beleuchtung: Schwingende Talglichter
 * Beheizung: Kohlebecken
 * Dielenboden
