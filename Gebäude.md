@@ -29,7 +29,7 @@
 
 # Eingangstor
 
-# Runder Turm
+# Runder Turm (fertig)
 
 # Eckiger Turm
 * Beleuchtung: Schwingende Talglichter
