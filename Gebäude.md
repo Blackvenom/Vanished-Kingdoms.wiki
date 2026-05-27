@@ -73,6 +73,7 @@
 * Bolzenlehre
 * Waage
 * Eisentopf mit drei Beinen für Schmelztiegel
+* Schusterkugel (für Bündelung des Lichts auf Werkbank)
 
 Armbrust Bestandteile:
 * Bogen (Holzkern, Horn und Sehnen)
