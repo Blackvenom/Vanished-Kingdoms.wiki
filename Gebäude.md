@@ -66,26 +66,23 @@
 * Amboss (um Sehnen zu klopfen)
 <img width="204" height="258" alt="image" src="https://github.com/user-attachments/assets/ac72b6ee-309f-4329-b35d-3642754f8c86" />
 
-Werkzeuge:
-Generelles:
-Maßband und Lineal
-Zwingen: Fixieren der Teile
-Leim: Verbinden der Holzteile
-Schleifstein: Um Stechbeitel und Messer zu schärfen
+Werkzeuge - Generelles:
+* Maßband und Lineal
+* Zwingen: Fixieren der Teile
+* Leim: Verbinden der Holzteile
+* Schleifstein: Um Stechbeitel und Messer zu schärfen
 
-Holzbearbeitung:
-Dechsel, Axt: Form der Säule erzeugen
-Stechbeitel, Schnitzmesser: Für die Strukturen in der Säule
-Ahle (Vorstecher), Bohrer: Für die Löcher in der Säule
-Kleiner Hammer: Um die Horn-Verzierungen einzuarbeiten
-Handhobel, Schleifklötze: Zum Bearbeiten der Säulen-Oberflächen
+Werkzeuge - Holzbearbeitung:
+* Dechsel, Axt: Form der Säule erzeugen
+* Stechbeitel, Schnitzmesser: Für die Strukturen in der Säule
+* Ahle (Vorstecher), Bohrer: Für die Löcher in der Säule
+* Kleiner Hammer: Um die Horn-Verzierungen einzuarbeiten
+* Handhobel, Schleifklötze: Zum Bearbeiten der Säulen-Oberflächen
 
-
-Metallbearbeitung:
-Schmiede, Amboss: Metallteile formen
-Metallsäge: 
-Hammer, Feilen und Raspeln: Metallteile final bearbeiten
-Zangen: Um Metallteile zu halten
+Werkzeuge - Metallbearbeitung:
+* Schmiede, Amboss: Metallteile formen
+* Metallsäge, Hammer, Feilen und Raspeln: Metallteile final bearbeiten
+* Zangen: Um Metallteile zu halten
 * Eisentopf mit drei Beinen für Schmelztiegel
 * Schusterkugel (für Bündelung des Lichts auf Werkbank)
 
