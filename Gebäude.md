@@ -46,7 +46,6 @@
 * Waffen
 
 # Wirtschaftsgebäude
-* Steinboden
 * Nischen in der Wand als Ablage für Talglichter
 
 * Schneidesel
